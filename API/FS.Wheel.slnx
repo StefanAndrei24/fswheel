@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="src/FS.Wheel.Api/FS.Wheel.Api.csproj" />
+  <Project Path="src/FS.Wheel.Core/FS.Wheel.Core.csproj" />
+  <Project Path="src/FS.Wheel.Infrastructure/FS.Wheel.Infrastructure.csproj" />
+  <Project Path="tests/FS.Wheel.UnitTests/FS.Wheel.UnitTests.csproj" />
+  <Project Path="tests/FS.Wheel.IntegrationTests/FS.Wheel.IntegrationTests.csproj" />
+</Solution>
+

@@ -1,0 +1,27 @@
+name: wheel
+description: "Release Name Wheel Flutter Web application."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  characters: ^1.4.1
+  flutter_riverpod: ^3.4.2
+  go_router: ^18.0.0
+  http: ^1.6.0
+  signalr_netcore: ^1.4.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
